@@ -1,0 +1,21 @@
+<?php
+/**
+ * @file config.local.php.ejemplo
+ * @brief Configuración local opcional del Evaluador de Rúbricas.
+ *
+ * Copie este fichero como "config.local.php" (en la misma carpeta) y ajuste lo
+ * que necesite. Si no existe, se usan los valores por defecto.
+ */
+return [
+    // Carpeta de datos. Por defecto: la carpeta "storage" de la aplicación.
+    // Recomendado: una carpeta FUERA de la zona publicada por el servidor web, por ejemplo
+    //   Linux:   '/var/lib/evaluador-rubricas'
+    //   Windows: 'D:/datos/evaluador-rubricas'
+    // 'almacen' => '/var/lib/evaluador-rubricas',
+
+    // Muestra los errores de PHP en pantalla. Solo para desarrollo, nunca en el servidor del centro.
+    'depurar' => false,
+
+    // Zona horaria de las fechas.
+    'zona_horaria' => 'Europe/Madrid',
+];

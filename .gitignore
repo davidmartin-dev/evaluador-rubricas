@@ -1,0 +1,18 @@
+# Configuración local (puede contener rutas o ajustes del centro)
+config.local.php
+
+# Datos de la aplicación: solo se versionan las protecciones de la carpeta
+storage/*
+!storage/.htaccess
+!storage/index.html
+
+# Documentación generada por Doxygen
+docs/api/
+html/
+latex/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

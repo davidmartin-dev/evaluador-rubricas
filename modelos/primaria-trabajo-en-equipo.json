@@ -1,0 +1,77 @@
+{
+  "descripcion": "Rúbrica modelo predefinida del Evaluador de Rúbricas.",
+  "rubrica": {
+    "titulo": "Trabajo en equipo",
+    "nivel_educativo": "Primaria",
+    "niveles": [
+      {
+        "titulo": "En inicio",
+        "valor": 1
+      },
+      {
+        "titulo": "En proceso",
+        "valor": 2
+      },
+      {
+        "titulo": "Conseguido",
+        "valor": 3
+      },
+      {
+        "titulo": "Destacado",
+        "valor": 4
+      }
+    ],
+    "aspectos": [
+      {
+        "titulo": "Escucha a los compañeros",
+        "peso": 2,
+        "descriptores": [
+          "Interrumpe a menudo y no escucha.",
+          "Escucha a veces, pero le cuesta esperar su turno.",
+          "Escucha y respeta el turno de palabra.",
+          "Escucha con atención y anima a hablar a todos."
+        ]
+      },
+      {
+        "titulo": "Aporta ideas",
+        "peso": 2,
+        "descriptores": [
+          "Casi nunca aporta ideas.",
+          "Aporta alguna idea cuando se le pide.",
+          "Aporta ideas útiles con frecuencia.",
+          "Aporta muchas ideas y ayuda a mejorar las de otros."
+        ]
+      },
+      {
+        "titulo": "Cumple su tarea",
+        "peso": 3,
+        "descriptores": [
+          "No termina su parte del trabajo.",
+          "Termina su parte con ayuda.",
+          "Termina su parte a tiempo.",
+          "Termina su parte y ayuda a los demás."
+        ]
+      },
+      {
+        "titulo": "Respeta las normas",
+        "peso": 1,
+        "descriptores": [
+          "Le cuesta respetar las normas del grupo.",
+          "Respeta algunas normas.",
+          "Respeta las normas del grupo.",
+          "Respeta las normas y ayuda a que se cumplan."
+        ]
+      },
+      {
+        "titulo": "Resultado final",
+        "peso": 2,
+        "descriptores": [
+          "El trabajo está incompleto.",
+          "El trabajo está completo pero poco cuidado.",
+          "El trabajo está completo y bien presentado.",
+          "El trabajo es completo, claro y original."
+        ]
+      }
+    ]
+  }
+}

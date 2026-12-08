@@ -1,0 +1,68 @@
+{
+  "descripcion": "Rúbrica modelo predefinida del Evaluador de Rúbricas.",
+  "rubrica": {
+    "titulo": "Exposición oral en grupo",
+    "nivel_educativo": "Primaria",
+    "niveles": [
+      {
+        "titulo": "Por mejorar",
+        "valor": 1
+      },
+      {
+        "titulo": "Bien",
+        "valor": 2
+      },
+      {
+        "titulo": "Muy bien",
+        "valor": 3
+      }
+    ],
+    "aspectos": [
+      {
+        "titulo": "Voz y claridad",
+        "peso": 2,
+        "descriptores": [
+          "Habla bajo o muy deprisa.",
+          "Se le entiende casi siempre.",
+          "Habla alto, claro y a buen ritmo."
+        ]
+      },
+      {
+        "titulo": "Conoce el tema",
+        "peso": 3,
+        "descriptores": [
+          "Lee todo el tiempo.",
+          "Explica con ayuda de sus notas.",
+          "Explica el tema con sus palabras."
+        ]
+      },
+      {
+        "titulo": "Mirada y postura",
+        "peso": 1,
+        "descriptores": [
+          "No mira al público.",
+          "Mira al público a veces.",
+          "Mira al público y mantiene buena postura."
+        ]
+      },
+      {
+        "titulo": "Material de apoyo",
+        "peso": 1,
+        "descriptores": [
+          "No usa material o no se entiende.",
+          "El material ayuda un poco.",
+          "El material es claro y ayuda a entender."
+        ]
+      },
+      {
+        "titulo": "Reparto de la exposición",
+        "peso": 2,
+        "descriptores": [
+          "Habla solo una persona.",
+          "Hablan casi todos, pero de forma desigual.",
+          "Todos participan de forma equilibrada."
+        ]
+      }
+    ]
+  }
+}

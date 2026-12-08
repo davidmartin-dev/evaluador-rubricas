@@ -1,0 +1,35 @@
+{
+  "descripcion": "Propuestas de niveles de desempeño para las rúbricas. Se pueden editar o ampliar respetando el formato (2 a 5 niveles, del más bajo al más alto).",
+  "escalas": [
+    {"niveles": 2, "grupo": "Escala dicotómica", "nombre": "Desempeño", "titulos": ["No logrado", "Logrado"]},
+    {"niveles": 2, "grupo": "Escala dicotómica", "nombre": "Criterio", "titulos": ["No cumple", "Cumple"]},
+    {"niveles": 2, "grupo": "Escala dicotómica", "nombre": "Evidencia", "titulos": ["No", "Sí"]},
+    {"niveles": 2, "grupo": "Escala dicotómica", "nombre": "Estado", "titulos": ["Pendiente", "Superado"]},
+    {"niveles": 3, "grupo": "Escala básica", "nombre": "Progreso", "titulos": ["Iniciado", "En proceso", "Conseguido"]},
+    {"niveles": 3, "grupo": "Escala básica", "nombre": "Calidad", "titulos": ["Insuficiente", "Aceptable", "Excelente"]},
+    {"niveles": 3, "grupo": "Escala básica", "nombre": "Autonomía", "titulos": ["Con ayuda constante", "Con apoyo puntual", "Autónomo"]},
+    {"niveles": 3, "grupo": "Escala básica", "nombre": "Frecuencia", "titulos": ["Nunca", "A veces", "Siempre"]},
+    {"niveles": 4, "grupo": "Estándar recomendado", "nombre": "Basada en el aprendizaje (LOMLOE/competencial)", "titulos": ["Novel", "Aprendiz", "Avanzado", "Experto"]},
+    {"niveles": 4, "grupo": "Estándar recomendado", "nombre": "Basada en el aprendizaje (variante)", "titulos": ["Iniciado", "En desarrollo", "Avanzado", "Experto"]},
+    {"niveles": 4, "grupo": "Estándar recomendado", "nombre": "Calificativa tradicional", "titulos": ["Insuficiente", "Suficiente", "Notable", "Sobresaliente"]},
+    {"niveles": 4, "grupo": "Estándar recomendado", "nombre": "Por nivel de dominio", "titulos": ["Bajo", "Básico", "Alto", "Superior"]},
+    {"niveles": 4, "grupo": "Estándar recomendado", "nombre": "Por cumplimiento", "titulos": ["No alcanzado", "Parcialmente alcanzado", "Alcanzado", "Superado con creces"]},
+    {"niveles": 5, "grupo": "Escala detallada", "nombre": "Cualitativa", "titulos": ["Deficiente", "Regular", "Bueno", "Muy bueno", "Excelente"]},
+    {"niveles": 5, "grupo": "Escala detallada", "nombre": "Progreso detallado", "titulos": ["Sin evidencias", "Inicial", "En desarrollo", "Consolidado", "Ejemplar"]},
+    {"niveles": 5, "grupo": "Escala detallada", "nombre": "Nivel de desempeño", "titulos": ["Muy bajo", "Bajo", "Medio", "Alto", "Muy alto"]}
+  ],
+  "valores": [
+    {"nombre": "Puntos simples (1, 2, 3...)", "recomendado": true, "por_niveles": {"2": [1, 2], "3": [1, 2, 3], "4": [1, 2, 3, 4], "5": [1, 2, 3, 4, 5]}},
+    {"nombre": "Puntos desde 0 (0, 1, 2...): el primer nivel es ausencia total", "por_niveles": {"2": [0, 1], "3": [0, 1, 2], "4": [0, 1, 2, 3], "5": [0, 1, 2, 3, 4]}},
+    {"nombre": "Escala progresiva base 10", "por_niveles": {"2": [0, 10], "3": [2.5, 6.5, 10], "4": [2.5, 5, 7.5, 10], "5": [2, 4, 6, 8, 10]}},
+    {"nombre": "Base 10 exigente (1-4-7-10)", "por_niveles": {"4": [1, 4, 7, 10]}},
+    {"nombre": "Base 10 exigente (2-5-8-10)", "por_niveles": {"4": [2, 5, 8, 10]}}
+  ],
+  "consejos": [
+    "Las escalas centradas en el progreso («En desarrollo», «Consolidado») suelen motivar más al alumnado.",
+    "Evita etiquetas negativas como «Malo» o «Deficiente» si la rúbrica es formativa; usa «En inicio» o «Por mejorar».",
+    "Mantén la coherencia: si usas niveles de autonomía, los descriptores de cada aspecto deben explicar cuánta ayuda se necesita.",
+    "Usa 0 en el primer nivel solo si significa «no entregado» o ausencia total; usa 1 si hay intento con errores graves.",
+    "La de 4 niveles evita la tendencia a elegir el valor central y obliga a decidir si el criterio está superado."
+  ]
+}

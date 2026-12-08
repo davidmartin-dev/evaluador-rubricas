@@ -1,0 +1,87 @@
+{
+  "descripcion": "Rúbrica modelo predefinida del Evaluador de Rúbricas.",
+  "rubrica": {
+    "titulo": "Proyecto de investigación en grupo",
+    "nivel_educativo": "ESO",
+    "niveles": [
+      {
+        "titulo": "Novel",
+        "valor": 1
+      },
+      {
+        "titulo": "Aprendiz",
+        "valor": 2
+      },
+      {
+        "titulo": "Avanzado",
+        "valor": 3
+      },
+      {
+        "titulo": "Experto",
+        "valor": 4
+      }
+    ],
+    "aspectos": [
+      {
+        "titulo": "Planteamiento de la pregunta",
+        "peso": 2,
+        "descriptores": [
+          "No hay una pregunta clara de investigación.",
+          "La pregunta es vaga o demasiado amplia.",
+          "La pregunta es clara y abordable.",
+          "La pregunta es clara, relevante y bien delimitada."
+        ]
+      },
+      {
+        "titulo": "Búsqueda de información",
+        "peso": 2,
+        "descriptores": [
+          "Usa una sola fuente poco fiable.",
+          "Usa varias fuentes, pero sin contrastar.",
+          "Usa fuentes fiables y variadas.",
+          "Contrasta fuentes fiables y las cita correctamente."
+        ]
+      },
+      {
+        "titulo": "Análisis y conclusiones",
+        "peso": 3,
+        "descriptores": [
+          "Copia información sin analizarla.",
+          "Resume la información con conclusiones simples.",
+          "Analiza los datos y extrae conclusiones coherentes.",
+          "Relaciona los datos con argumentos sólidos y propone mejoras."
+        ]
+      },
+      {
+        "titulo": "Organización del grupo",
+        "peso": 2,
+        "descriptores": [
+          "No hay reparto de tareas.",
+          "El reparto es desigual o poco claro.",
+          "El reparto es equilibrado y se cumple.",
+          "Se planifica, se revisa y se ajusta el reparto con eficacia."
+        ]
+      },
+      {
+        "titulo": "Presentación del producto",
+        "peso": 1,
+        "descriptores": [
+          "Desordenado, con muchos errores.",
+          "Comprensible, con algunos errores.",
+          "Ordenado, claro y con pocos errores.",
+          "Muy cuidado, atractivo y sin errores."
+        ]
+      },
+      {
+        "titulo": "Cumplimiento de plazos",
+        "peso": 1,
+        "descriptores": [
+          "No entrega o entrega muy tarde.",
+          "Entrega tarde o con partes pendientes.",
+          "Entrega a tiempo.",
+          "Entrega a tiempo y con revisiones previas."
+        ]
+      }
+    ]
+  }
+}

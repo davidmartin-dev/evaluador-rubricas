@@ -1,0 +1,87 @@
+{
+  "descripcion": "Rúbrica modelo predefinida del Evaluador de Rúbricas.",
+  "rubrica": {
+    "titulo": "Proyecto técnico en equipo",
+    "nivel_educativo": "Bachillerato/FP",
+    "niveles": [
+      {
+        "titulo": "No logrado",
+        "valor": 1
+      },
+      {
+        "titulo": "En proceso",
+        "valor": 2
+      },
+      {
+        "titulo": "Logrado",
+        "valor": 3
+      },
+      {
+        "titulo": "Excelente",
+        "valor": 4
+      }
+    ],
+    "aspectos": [
+      {
+        "titulo": "Planificación",
+        "peso": 2,
+        "descriptores": [
+          "Sin planificación ni cronograma.",
+          "Cronograma incompleto o irreal.",
+          "Cronograma realista y seguido.",
+          "Cronograma detallado, seguido y revisado."
+        ]
+      },
+      {
+        "titulo": "Solución técnica",
+        "peso": 3,
+        "descriptores": [
+          "No funciona o no responde al encargo.",
+          "Funciona parcialmente.",
+          "Funciona y responde al encargo.",
+          "Funciona de forma óptima y aporta mejoras."
+        ]
+      },
+      {
+        "titulo": "Documentación",
+        "peso": 2,
+        "descriptores": [
+          "Ausente o ilegible.",
+          "Incompleta.",
+          "Completa y clara.",
+          "Completa, clara y profesional."
+        ]
+      },
+      {
+        "titulo": "Seguridad y normas",
+        "peso": 1,
+        "descriptores": [
+          "No respeta las normas de seguridad.",
+          "Las respeta con recordatorios.",
+          "Las respeta siempre.",
+          "Las respeta y las promueve en el equipo."
+        ]
+      },
+      {
+        "titulo": "Coordinación del equipo",
+        "peso": 2,
+        "descriptores": [
+          "Sin coordinación.",
+          "Coordinación irregular.",
+          "Coordinación eficaz.",
+          "Coordinación excelente con roles claros."
+        ]
+      },
+      {
+        "titulo": "Autoevaluación y mejora",
+        "peso": 1,
+        "descriptores": [
+          "No identifica errores.",
+          "Identifica errores sin proponer mejoras.",
+          "Identifica errores y propone mejoras.",
+          "Aplica mejoras de forma autónoma."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "descripcion": "Rúbrica modelo predefinida del Evaluador de Rúbricas.",
+  "rubrica": {
+    "titulo": "Trabajo cooperativo",
+    "nivel_educativo": "ESO",
+    "niveles": [
+      {
+        "titulo": "Iniciado",
+        "valor": 1
+      },
+      {
+        "titulo": "En desarrollo",
+        "valor": 2
+      },
+      {
+        "titulo": "Avanzado",
+        "valor": 3
+      },
+      {
+        "titulo": "Experto",
+        "valor": 4
+      }
+    ],
+    "aspectos": [
+      {
+        "titulo": "Responsabilidad individual",
+        "peso": 3,
+        "descriptores": [
+          "No asume su rol ni sus tareas.",
+          "Asume su rol con recordatorios.",
+          "Asume su rol y cumple sus tareas.",
+          "Asume su rol con iniciativa y calidad."
+        ]
+      },
+      {
+        "titulo": "Comunicación",
+        "peso": 2,
+        "descriptores": [
+          "No comunica ideas o lo hace de forma inadecuada.",
+          "Comunica ideas, pero escucha poco.",
+          "Comunica con respeto y escucha a los demás.",
+          "Facilita el diálogo y busca acuerdos."
+        ]
+      },
+      {
+        "titulo": "Resolución de conflictos",
+        "peso": 1,
+        "descriptores": [
+          "Provoca o ignora los conflictos.",
+          "Necesita ayuda externa para resolverlos.",
+          "Propone soluciones razonables.",
+          "Media y resuelve los conflictos de forma positiva."
+        ]
+      },
+      {
+        "titulo": "Ayuda entre compañeros",
+        "peso": 2,
+        "descriptores": [
+          "No ayuda aunque se lo pidan.",
+          "Ayuda si se lo piden.",
+          "Ofrece ayuda cuando ve dificultades.",
+          "Se asegura de que todo el grupo aprende."
+        ]
+      },
+      {
+        "titulo": "Calidad del trabajo común",
+        "peso": 2,
+        "descriptores": [
+          "Insuficiente e incompleto.",
+          "Aceptable con carencias.",
+          "Completo y correcto.",
+          "Excelente y bien integrado."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "descripcion": "Rúbrica modelo predefinida del Evaluador de Rúbricas.",
+  "rubrica": {
+    "titulo": "Presentación de un proyecto",
+    "nivel_educativo": "Bachillerato/FP",
+    "niveles": [
+      {
+        "titulo": "Insuficiente",
+        "valor": 2.5
+      },
+      {
+        "titulo": "Suficiente",
+        "valor": 5
+      },
+      {
+        "titulo": "Notable",
+        "valor": 7.5
+      },
+      {
+        "titulo": "Sobresaliente",
+        "valor": 10
+      }
+    ],
+    "aspectos": [
+      {
+        "titulo": "Rigor del contenido",
+        "peso": 3,
+        "descriptores": [
+          "Contiene errores importantes o es superficial.",
+          "Correcto pero poco profundo.",
+          "Correcto, completo y bien fundamentado.",
+          "Riguroso, profundo y con aportaciones propias."
+        ]
+      },
+      {
+        "titulo": "Estructura del discurso",
+        "peso": 2,
+        "descriptores": [
+          "Sin estructura reconocible.",
+          "Estructura básica con saltos.",
+          "Introducción, desarrollo y cierre claros.",
+          "Estructura muy clara con transiciones fluidas."
+        ]
+      },
+      {
+        "titulo": "Recursos visuales",
+        "peso": 1,
+        "descriptores": [
+          "Inexistentes o recargados.",
+          "Correctos pero poco útiles.",
+          "Claros y adecuados al mensaje.",
+          "Profesionales y muy eficaces."
+        ]
+      },
+      {
+        "titulo": "Comunicación oral",
+        "peso": 2,
+        "descriptores": [
+          "Lectura literal, sin contacto visual.",
+          "Apoyo frecuente en notas.",
+          "Expresión fluida y buen contacto visual.",
+          "Expresión segura, convincente y adaptada al público."
+        ]
+      },
+      {
+        "titulo": "Respuesta a preguntas",
+        "peso": 1,
+        "descriptores": [
+          "No responde o responde de forma incorrecta.",
+          "Responde de forma parcial.",
+          "Responde con corrección.",
+          "Responde con precisión y amplía la información."
+        ]
+      },
+      {
+        "titulo": "Gestión del tiempo",
+        "peso": 1,
+        "descriptores": [
+          "Muy fuera del tiempo previsto.",
+          "Desajuste notable de tiempo.",
+          "Se ajusta al tiempo con leves desvíos.",
+          "Se ajusta al tiempo de forma exacta."
+        ]
+      }
+    ]
+  }
+}

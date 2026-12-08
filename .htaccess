@@ -1,0 +1,9 @@
+# Evaluador de Rúbricas · protección cuando la raíz del proyecto queda publicada (Apache 2.4).
+# Lo ideal es que el DocumentRoot (o un Alias) apunte directamente a la carpeta "public".
+Options -Indexes
+
+# Solo se puede acceder a index.php de la raíz y a la carpeta public/
+RedirectMatch 404 ^/(?:.*/)?(src|storage|plantillas|lib|herramientas|tests|docs|modelos|recursos|ejemplos)(/|$)
+<FilesMatch "\.(json|md|lock|dist|log|sh|bat|ejemplo)$">
+    Require all denied
+</FilesMatch>
